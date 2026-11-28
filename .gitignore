@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env
+.DS_Store
+npm-debug.log*
+
+# Assignment screenshots (kept locally, submitted in the Word doc)
+Screenshot_Final/

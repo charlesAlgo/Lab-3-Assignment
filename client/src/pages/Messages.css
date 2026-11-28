@@ -1,0 +1,56 @@
+/* Messages.css - the admin's list of contact-form messages */
+
+.message-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.message-card {
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.message-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.message-name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.message-date {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.message-meta {
+  margin: 0.35rem 0 0;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.message-meta a {
+  color: var(--color-primary);
+}
+
+.message-body {
+  margin: 1rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .message-card {
+    padding: 1.1rem;
+  }
+}

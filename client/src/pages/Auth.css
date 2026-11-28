@@ -1,0 +1,46 @@
+/* Auth.css - sign in and sign up pages */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.auth-card .page-title {
+  margin-top: 0;
+}
+
+.auth-intro {
+  margin: 0 0 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.auth-switch {
+  margin: 1.5rem 0 0;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.auth-switch a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .auth-card {
+    padding: 1.75rem 1.25rem;
+  }
+}
